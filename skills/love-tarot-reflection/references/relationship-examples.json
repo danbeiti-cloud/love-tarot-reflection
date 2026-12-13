@@ -1,0 +1,90 @@
+{
+  "zh": {
+    "request": {
+      "story": "分开两个月了，他还会发以前一起听的歌。可我提了两次见面，他都没接话。我们还有可能吗？",
+      "language": "zh",
+      "spread": "relationship",
+      "picks": [
+        {
+          "index": 41,
+          "reversed": false
+        },
+        {
+          "index": 51,
+          "reversed": false
+        },
+        {
+          "index": 43,
+          "reversed": false
+        }
+      ]
+    },
+    "response": {
+      "focus": 5,
+      "evidence": [
+        2,
+        4,
+        3
+      ],
+      "summary": "如果你问复合，我对近期并不乐观。歌还在发，可你两次把话题带到见面，话都停在了那里。",
+      "paragraphs": [
+        "圣杯六里有怀念的味道。挑一首只有你们懂的歌，确实很容易让人心软。要把它读成他想重新开始，我觉得还差一步。",
+        "宝剑二卡在一个选择上。聊过去，你们有现成的话题。一说到见面，就得回答现在还愿不愿意往前走。",
+        "圣杯八更偏向抽身。照这个节奏，接下来更像偶尔还会联系，关系却慢慢淡下来。"
+      ],
+      "synthesis": {
+        "positions": [
+          1,
+          3
+        ],
+        "kind": 4,
+        "text": "圣杯六往回看，圣杯八却往外走。所以我会把这份留恋算进去，也会把复合的机会看低一些。"
+      },
+      "step": "如果下一次他自己把见面的时间和地点提出来，我才会重新看好这件事。"
+    }
+  },
+  "en": {
+    "request": {
+      "story": "She asked me out twice. When I had to cancel she picked another day. Is this going anywhere?",
+      "language": "en",
+      "spread": "relationship",
+      "picks": [
+        {
+          "index": 46,
+          "reversed": false
+        },
+        {
+          "index": 66,
+          "reversed": false
+        },
+        {
+          "index": 37,
+          "reversed": false
+        }
+      ]
+    },
+    "response": {
+      "focus": 3,
+      "evidence": [
+        1,
+        2,
+        2
+      ],
+      "summary": "I like the chances of this developing. What stands out is how quickly she made room for another date when the first one fell through.",
+      "paragraphs": [
+        "The Page of Cups suggests early interest. Asking twice gives that spark some weight.",
+        "The Three of Pentacles puts the emphasis on making plans together. She helped find a way around a real scheduling problem.",
+        "The Two of Cups leans toward a more mutual connection. I'd expect the next few conversations to feel a little less like guesswork."
+      ],
+      "synthesis": {
+        "positions": [
+          1,
+          2
+        ],
+        "kind": 1,
+        "text": "The Page of Cups gives me a hint of attraction. The Three of Pentacles makes me more optimistic because she followed through."
+      },
+      "step": "Watch whether making time for each other stays this easy once the two of you meet."
+    }
+  }
+}
